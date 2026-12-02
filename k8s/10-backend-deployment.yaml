@@ -20,7 +20,7 @@ spec:
 
       containers:
         - name: backend
-          image: ghcr.io/klimarrc/REPOSITORY-NAME/backend:latest
+          image: ghcr.io/klimarrc/devops-module-6-part-3-assignment-kailine-lima-backend:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
